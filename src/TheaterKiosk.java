@@ -8,7 +8,7 @@ public class TheaterKiosk {
         age = in.nextInt();
         if (age>=21) {
             System.out.println("Here is your wrist band!");
-        }
+        }else;
 
 
     }
